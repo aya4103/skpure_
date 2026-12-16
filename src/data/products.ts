@@ -1,13 +1,21 @@
 import { Product, PackRoutine, InteractiveVideo } from '../types';
+import heroCampaignImg from '../assets/images/skpure_hero_campaign_1793833535544.jpg';
+import hydrationLineImg from '../assets/images/skpure_hydration_line_1793833536095.jpg';
+import acneLineImg from '../assets/images/skpure_acne_line_1793833536762.jpg';
+import giftsPromoImg from '../assets/images/skpure_gifts_promo_1793833537447.jpg';
+import quiSomImg from '../assets/images/skpure_qui_som_1794859039857.jpg';
+import blogSalicylicImg from '../assets/images/skpure_blog_salicylic_1794859039456.jpg';
+import blogHypochlorousImg from '../assets/images/skpure_blog_hypochlorous_1794859040890.jpg';
+import botanicalHarvestImg from '../assets/images/skpure_botanical_harvest_1794916906011.jpg';
 
-export const HERO_IMAGE = '/src/assets/images/skpure_hero_campaign_1793833535544.jpg';
-export const HYDRATION_IMAGE = '/src/assets/images/skpure_hydration_line_1793833536095.jpg';
-export const ACNE_IMAGE = '/src/assets/images/skpure_acne_line_1793833536762.jpg';
-export const GIFTS_IMAGE = '/src/assets/images/skpure_gifts_promo_1793833537447.jpg';
-export const QUI_SOM_IMAGE = '/src/assets/images/skpure_qui_som_1794859039857.jpg';
-export const BLOG_SALICYLIC_IMAGE = '/src/assets/images/skpure_blog_salicylic_1794859039456.jpg';
-export const BLOG_HYPOCHLOROUS_IMAGE = '/src/assets/images/skpure_blog_hypochlorous_1794859040890.jpg';
-export const BOTANICAL_HARVEST_IMAGE = '/src/assets/images/skpure_botanical_harvest_1794916906011.jpg';
+export const HERO_IMAGE = heroCampaignImg;
+export const HYDRATION_IMAGE = hydrationLineImg;
+export const ACNE_IMAGE = acneLineImg;
+export const GIFTS_IMAGE = giftsPromoImg;
+export const QUI_SOM_IMAGE = quiSomImg;
+export const BLOG_SALICYLIC_IMAGE = blogSalicylicImg;
+export const BLOG_HYPOCHLOROUS_IMAGE = blogHypochlorousImg;
+export const BOTANICAL_HARVEST_IMAGE = botanicalHarvestImg;
 
 export const HYDRATION_PRODUCTS: Product[] = [
   {

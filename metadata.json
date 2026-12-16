@@ -1,0 +1,6 @@
+{
+  "name": "SKpure - Skincare & K-Beauty de Alta Gama",
+  "description": "Tienda interactiva y catálogo de alta gama de SKpure: cosmética coreana con líneas de Hidratación y Tratamientos Acné, formatos estándar y minitallas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
